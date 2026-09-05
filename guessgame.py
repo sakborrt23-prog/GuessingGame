@@ -18,5 +18,6 @@ while guess != jackpot:
 print ("Congratulations ! You guessed it right.")
 print ("You took", counter, "attempts to guess the number.")
 print ("Hello")
+print (2222)
 
 
